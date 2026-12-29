@@ -1,0 +1,56 @@
+/* BANNER REGION */
+/*
+- BANNER
+*/
+
+// BANNER
+
+.banner {
+  background-image: url(../images/header.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  color: $white;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 20vh; 
+  overflow: hidden;
+  padding: 2.5rem;
+  position:relative;
+  transition: min-height .5s ease-out; 
+  &:before {
+    background: $background-gray;
+    bottom: -10%;
+    content: " ";
+    height: 150%;
+    position: absolute;
+    left: -16.66%;
+    right: 0;
+    transform: rotate(20deg);
+    top: -40%;
+    transition: all .75s ease;
+    width: 50%;
+    //z-index: 1;
+  }
+  &:after {
+    box-shadow: inset 0 -7px 35px -7px rgba(0,0,0,.05);
+    content: " ";
+    height: 100%;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    width: 100%;
+    
+  }
+  &--full-screen {
+    //height: calc(100vh - 5rem);
+    min-height: calc(100vh - 5rem);
+    transition: min-height .2s ease-in;  
+  }
+  &--hidden {
+    height: 0; 
+    min-height: 0;
+    padding: 0;
+  }
+}

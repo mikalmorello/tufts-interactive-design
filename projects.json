@@ -1,0 +1,68 @@
+[
+ {
+  "title": "Tufts Admissions",
+  "field_project_banner_1": "assets/screens/admissions.jpg",
+  "field_project_banner": "assets/screens/admissions.jpg",
+  "field_project_introduction": "Sample description written for this demo.",
+  "body": "Sample description written for this demo.",
+  "field_project_link": "#",
+  "field_project_link_1": "sample project",
+  "title_1": "Team A",
+  "field_project_platform": "Drupal"
+ },
+ {
+  "title": "Tufts Athletics",
+  "field_project_banner_1": "assets/screens/athletics.jpg",
+  "field_project_banner": "assets/screens/athletics.jpg",
+  "field_project_introduction": "Sample description written for this demo.",
+  "body": "Sample description written for this demo.",
+  "field_project_link": "#",
+  "field_project_link_1": "sample project",
+  "title_1": "Team B",
+  "field_project_platform": "WordPress"
+ },
+ {
+  "title": "Tufts Engineering",
+  "field_project_banner_1": "assets/screens/engineering.jpg",
+  "field_project_banner": "assets/screens/engineering.jpg",
+  "field_project_introduction": "Sample description written for this demo.",
+  "body": "Sample description written for this demo.",
+  "field_project_link": "#",
+  "field_project_link_1": "sample project",
+  "title_1": "Team A",
+  "field_project_platform": "Drupal"
+ },
+ {
+  "title": "Tufts Events",
+  "field_project_banner_1": "assets/screens/events.jpg",
+  "field_project_banner": "assets/screens/events.jpg",
+  "field_project_introduction": "Sample description written for this demo.",
+  "body": "Sample description written for this demo.",
+  "field_project_link": "#",
+  "field_project_link_1": "sample project",
+  "title_1": "Team C",
+  "field_project_platform": "WordPress"
+ },
+ {
+  "title": "Tufts Magazine",
+  "field_project_banner_1": "assets/screens/magazine.jpg",
+  "field_project_banner": "assets/screens/magazine.jpg",
+  "field_project_introduction": "Sample description written for this demo.",
+  "body": "Sample description written for this demo.",
+  "field_project_link": "#",
+  "field_project_link_1": "sample project",
+  "title_1": "Team B",
+  "field_project_platform": "Drupal"
+ },
+ {
+  "title": "Tufts Student Life",
+  "field_project_banner_1": "assets/screens/student-life.jpg",
+  "field_project_banner": "assets/screens/student-life.jpg",
+  "field_project_introduction": "Sample description written for this demo.",
+  "body": "Sample description written for this demo.",
+  "field_project_link": "#",
+  "field_project_link_1": "sample project",
+  "title_1": "Team C",
+  "field_project_platform": "Drupal"
+ }
+]

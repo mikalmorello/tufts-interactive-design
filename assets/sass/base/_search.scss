@@ -1,0 +1,96 @@
+/* SEARCH */
+/*
+- SEARCH
+- lOAD MORE
+- ANIMATION
+*/
+
+// SEARCH
+
+.search {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin: 0 1.5rem; 
+  position: relative;
+  width: 100%;
+  z-index: 2;
+  //.search__input
+  &__input {
+    border: none;
+    font-size: 2.5rem;
+    font-family: $oswald;
+    font-weight: 300;
+    padding: .5rem 1.5rem .5rem 2rem;
+    margin: 1.5rem 0;
+    text-transform: uppercase;
+    width: 100%;
+    &::placeholder {
+      //font-style: italic;
+    }
+  }
+  &__cursor {
+    animation-name: blink;
+	animation-duration: 1s;
+	animation-iteration-count: infinite;
+    background-color: gray;
+    height: calc(100% - 4rem);
+    left: 1.5rem;
+    opacity: 1;
+    position: absolute;
+    top: 2rem;
+	width: 1px;
+  }
+  &__input:focus + &__cursor {
+	display: none;
+  }
+  //.search__button 
+  &__button {
+    border: none;
+    background: $white;
+    display: flex;
+    font-size: 2rem;
+    font-weight: 300;
+    justify-content: center;
+    min-width: 5rem;
+    padding: 1rem;
+    margin: 1.5rem 0;
+    svg {
+      color: $black;
+      height: 2rem;
+      transition: color 0.5s ease;
+      width: 2rem;
+    }
+  }
+  &__button:hover {
+    svg {
+      color: $black;
+    }
+  }
+
+}
+
+
+// LOAD MORE
+
+.load-more {
+  background: $white;
+  border-radius: 1rem; 
+  display: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  margin: 0 auto;
+  padding: 10px 20px;
+  text-align: center;
+  &--show {
+    display: inline-block;
+  }
+}
+
+
+// ANIMATION
+
+@keyframes blink {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
