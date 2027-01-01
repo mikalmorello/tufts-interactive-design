@@ -1,6 +1,6 @@
 // VARIABLES
 const xhr = new XMLHttpRequest(),
-      baseUrl = 'projects.json',
+      baseUrl = window.LIVE_DATA_URL || 'projects.json',
       main = document.getElementById('main'),
       banner = document.getElementById('banner'),
       aside = document.getElementById('aside'),
