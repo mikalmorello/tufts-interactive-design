@@ -43,8 +43,14 @@ function callThatAPI(searchParams, isSearchNew) {
 
 // API Success
 function handleSuccess() {
+  var response;
+  try {
+    response = JSON.parse(xhr.responseText);
+  } catch (error) {
+    return handleError();
+  }
+  noResultsContainer.classList.add('section--hide');
   searchCount = searchCount + 1;
-  var response = JSON.parse(xhr.responseText);
   loadResults(response);
   if (searchCount === 1) {
     banner.classList.remove('banner--full-screen');
@@ -56,6 +62,8 @@ function handleSuccess() {
 // API Error
 function handleError() {
   resetResults();
+  banner.classList.remove('banner--full-screen');
+  noResultsContainer.classList.remove('section--hide');
 }
 
 // Load Results
