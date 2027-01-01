@@ -6,7 +6,9 @@
   <link rel="stylesheet" href="assets/css/animate.css"> 
   <link rel="stylesheet" href="assets/css/tufts-interactive.css">
   <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700|Oswald:300,400,500" rel="stylesheet">
+  <script src="assets/js/data-mode.js"></script>
   <style>
+    html[data-mode="live"] .beta{display:none}
     @media (max-width:700px){
       .section--search{padding-top:56px !important;flex-direction:column !important;align-items:stretch !important;width:100% !important;box-sizing:border-box;padding-left:16px !important;padding-right:16px !important;margin:0 !important;left:0 !important}
       .section__header,.section__form,.search{width:100% !important;margin:0 !important;padding:0 !important;box-sizing:border-box}
@@ -20,6 +22,7 @@
 </head>
 <body>
   <!-- HEADER -->
+  <div style="position:relative;z-index:100">
   <header id="header" class="header">
     <div class="header__container">
       <!-- BRANDING -->
@@ -51,7 +54,7 @@
           </g>
         </svg>
       </div>
-      <div class="header__site-name" style="position:relative"><span style="position:absolute;top:0;right:-4px;font:700 9px/1 sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;top:-6px;right:-26px">beta</span>
+      <div class="header__site-name" style="position:relative"><span class="beta" style="position:absolute;top:0;right:-4px;font:700 9px/1 sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;top:-6px;right:-26px">beta</span>
         <svg width="103px" height="31px" viewBox="0 0 103 31" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
           <g id="PROJECTS" stroke="none" stroke-width="1"  transform="translate(-248.000000, -18.000000)">
             <g id="PROJECT-NAVIGATION" transform="translate(140.000000, 13.000000)" >
@@ -93,6 +96,7 @@
       </div>
     </div>
   </header>
+  </div>
   <!-- BANNER -->
   <section id="banner" class="banner banner--full-screen">
     <section id="searchContainer" class="section section--search animated">
